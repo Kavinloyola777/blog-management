@@ -24,9 +24,8 @@ Database: MySQL
 
 ### 1. Clone the Repository
 
-"bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-cd rx-square-blog"
+git clone https://github.com/Kavinloyola777/blog-management.git
+cd blog-management
 
 ### 2. Setup the Database
 
@@ -38,36 +37,23 @@ CREATE DATABASE blog;
 
 Import the database structure:
 
-```bash
 mysql -u root -p blog < backend/blog.sql
-```
 
 ### 3. Setup the Backend
 
-```bash
 cd backend
 npm install
-```
+node index.js
 
 Create a `.env` file using `.env.example` and enter your MySQL credentials.
-
-Start the backend:
-
-```bash
-node index.js
-```
 
 Backend runs at `http://localhost:5000`.
 
 ### 4. Setup the Frontend
 
-Open another terminal:
-
-```bash
 cd frontend
 npm install
 npm run dev
-```
 
 Open the local URL displayed by Vite in your browser.
 
