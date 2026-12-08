@@ -1,31 +1,30 @@
-
 # Blog Management Application
 
 A full-stack Blog Management Application built using React, Node.js, Express.js and MySQL.
 
 ## Features
 
- * Add new blogs
- * View all blogs
- * Edit existing blogs
- * Delete blogs
- * Upload and display blog images
- * Store blog details in MySQL
+- Add new blogs
+- View all blogs
+- Edit existing blogs
+- Delete blogs
+- Upload and display blog images
+- Store blog details in MySQL
 
 ## Technologies Used
 
-Frontend: React, Vite, Axios
-
-Backend: Node.js, Express.js, Multer
-
-Database: MySQL
+- Frontend: React, Vite, Axios
+- Backend: Node.js, Express.js, Multer
+- Database: MySQL
 
 ## Project Setup
 
 ### 1. Clone the Repository
 
+```bash
 git clone https://github.com/Kavinloyola777/blog-management.git
 cd blog-management
+```
 
 ### 2. Setup the Database
 
@@ -37,13 +36,17 @@ CREATE DATABASE blog;
 
 Import the database structure:
 
+```bash
 mysql -u root -p blog < backend/blog.sql
+```
 
 ### 3. Setup the Backend
 
+```bash
 cd backend
 npm install
 node index.js
+```
 
 Create a `.env` file using `.env.example` and enter your MySQL credentials.
 
@@ -51,9 +54,13 @@ Backend runs at `http://localhost:5000`.
 
 ### 4. Setup the Frontend
 
+Open another terminal:
+
+```bash
 cd frontend
 npm install
 npm run dev
+```
 
 Open the local URL displayed by Vite in your browser.
 
